@@ -1,2 +1,2 @@
 # QA-101
-My first hands on practice as a budding QA Analyst 
+My first hand guide for a budding QA Analyst 
